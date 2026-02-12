@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/>
+    <title>大地色系聊天应用</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        "sage": {
+                            DEFAULT: "#8aa682",
+                            50: "#f4f7f4",
+                            100: "#e7eee8",
+                            200: "#cfded1",
+                            300: "#abc5af",
+                            400: "#8aa682",
+                            500: "#74916c",
+                            600: "#5b7454",
+                        },
+                        "terracotta": {
+                            DEFAULT: "#c55a3c",
+                            50: "#fdf6f3",
+                            100: "#faece7",
+                            200: "#f4d8cf",
+                            300: "#eaad9a",
+                            400: "#dc7c5f",
+                            500: "#c55a3c",
+                        },
+                        "cream": {
+                            DEFAULT: "#fdfcf9",
+                            50: "#fdfcf9",
+                            100: "#f8f5ee",
+                            200: "#f1ede4",
+                            300: "#e6e2d3",
+                            400: "#d9d2c5",
+                        },
+                        "earth-bg": "#F9F8F6",
+                        "earth-surface": "#F2F0EB",
+                        "earth-sage": "#C5D3C1",
+                        "earth-text-dark": "#2D312E",
+                        "earth-accent": "#8A9A5B",
+                        "charcoal": "#2c2c2c",
+                        "olive": "#7c844a",
+                        "mustard": "#d4a34b",
+                        "surface-warm": "#f5f0e6",
+                    },
+                    fontFamily: {
+                        "sans": ["Plus Jakarta Sans", "sans-serif"],
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "m3": "1.75rem",
+                        "2xl": "1.25rem",
+                        "3xl": "1.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer base {
+            body {
+                @apply font-sans antialiased text-earth-text-dark bg-cream-200 overflow-hidden;
+                -webkit-tap-highlight-color: transparent;
+            }
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .ios-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .message-area::-webkit-scrollbar {
+            width: 4px;
+        }
+        .message-area::-webkit-scrollbar-track {
+            background: transparent;
+        }
+        .message-area::-webkit-scrollbar-thumb {
+            background: #C5D3C1;
+            border-radius: 10px;
+        }
+        /* Mobile height fixes */
+        #root {
+            height: 100dvh;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://esm.sh/@google/genai@^1.41.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="flex items-center justify-center min-h-screen">
+    <div id="root" class="w-full"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "EarthTone Chat",
+  "description": "A sophisticated chat application with a calming earth-tone aesthetic, featuring real-time AI conversation and seamless navigation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
